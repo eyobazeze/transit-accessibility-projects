@@ -17,5 +17,13 @@ keywords:
   - OpenStreetMap
   - WorldPop
   - spatial analysis
-version: 1.0.2
-date-released: 2026-10-26
+references:
+  - type: article
+    title: "Population-Weighted Proximity to Mapped Public Transit in Addis Ababa: A Spatial Analysis Using Gridded Population and OpenStreetMap Data"
+    authors:
+      - family-names: Negussie
+        given-names: "Eyob Azeze"
+    year: 2026
+    url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7678938"
+version: 1.0.3
+date-released: 2026-11-04
