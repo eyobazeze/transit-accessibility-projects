@@ -2,7 +2,7 @@
 
 A reproducible spatial analysis of population proximity to **OSM-mapped public transit access points** in Addis Ababa, Ethiopia.
 
-> **Paper:** *Population-Weighted Proximity to Mapped Public Transit in Addis Ababa: A Spatial Analysis Using Gridded Population and OpenStreetMap Data*
+> **Paper:** *Population-Weighted Proximity to Mapped Public Transit in Addis Ababa: A Spatial Analysis Using Gridded Population and OpenStreetMap Data* (SSRN working paper): https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7678938
 
 ## Research question
 
@@ -74,10 +74,10 @@ In this project, **population-weighted proximity** means that threshold coverage
 For threshold \(T\):
 
 \[
-CT = [Σ Pi I(di ≤ T) / Σ Pi] × 100
+C_T = \frac{\sum_i P_i I(d_i \leq T)}{\sum_i P_i} \times 100
 \]
 
-where \(Pi\) is estimated population and \(di\) is Euclidean distance to the nearest mapped transit access point.
+where \(P_i\) is estimated population and \(d_i\) is Euclidean distance to the nearest mapped transit access point.
 
 ## Important interpretation limits
 
