@@ -189,4 +189,4 @@ Map data from OpenStreetMap, available under the Open Database License (ODbL): h
 ## Author
 
 **Eyob Azeze Negussie**  
-Independent Researcher, Addis Ababa, Ethiopia
+Independent Researcher
