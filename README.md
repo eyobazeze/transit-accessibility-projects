@@ -25,7 +25,7 @@ At 500 m, 60 high-density screening-priority cells were identified. Together the
 
 ### Population
 
-- **Source:** WorldPop Global 2015–2030 constrained population counts, release R2025A v1, year 2026 (file `eth_pop_2026_CN_100m_R2025A_v1.tif`; the repository holds a clip of it, `addis_population_clipped.tif`)
+- **Source:** WorldPop Global 2015 – 2030 constrained population counts, release R2025A v1, year 2026 (file `eth_pop_2026_CN_100m_R2025A_v1.tif`; the repository holds a clip of it, `addis_population_clipped.tif`)
 - Approximate resolution: 100 m (3 arc-seconds)
 - Constrained product: unsettled pixels are NoData (about 8% of pixels inside the study boundary)
 - Population values represent **estimated people per grid cell**.
@@ -74,7 +74,7 @@ In this project, **population-weighted proximity** means that threshold coverage
 For threshold \(T\):
 
 \[
-C_T = \frac{\sum_i P_i I(d_i \leq T)}{\sum_i P_i} \times 100
+CT = \frac{\sumi Pi I(di \leq T)}{\sumi Pi} \times 100
 \]
 
 where \(P_i\) is estimated population and \(d_i\) is Euclidean distance to the nearest mapped transit access point.
