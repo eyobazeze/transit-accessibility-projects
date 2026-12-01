@@ -77,7 +77,7 @@ For threshold \(T\):
 CT = \frac{\sumi Pi I(di \leq T)}{\sumi Pi} \times 100
 \]
 
-where \(P_i\) is estimated population and \(d_i\) is Euclidean distance to the nearest mapped transit access point.
+where \(Pi\) is estimated population and \(di\) is Euclidean distance to the nearest mapped transit access point.
 
 ## Important interpretation limits
 
