@@ -1,6 +1,6 @@
 # Population-Weighted Transit Proximity in Addis Ababa
 
-A reproducible spatial analysis of population proximity to **OSM-mapped public transit access points** in Addis Ababa, Ethiopia.
+A reproducible spatial analysis of population proximity to OSM-mapped public transit access points in Addis Ababa, Ethiopia.
 
 > **Paper:** *Population-Weighted Proximity to Mapped Public Transit in Addis Ababa: A Spatial Analysis Using Gridded Population and OpenStreetMap Data* (SSRN working paper): https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7678938
 
@@ -8,7 +8,7 @@ A reproducible spatial analysis of population proximity to **OSM-mapped public t
 
 **Where in Addis Ababa do high-density areas have relatively poor proximity to mapped public transit?**
 
-The study deliberately measures **Euclidean proximity to mapped transit access points**, not full transport accessibility. It does not estimate walking time, service quality, destination accessibility, or whether a location is adequately served.
+The study deliberately measures Euclidean proximity to mapped transit access points, not full transport accessibility. It does not estimate walking time, service quality, destination accessibility, or whether a location is adequately served.
 
 ## Main results
 
