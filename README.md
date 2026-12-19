@@ -6,7 +6,7 @@ A reproducible spatial analysis of population proximity to OSM-mapped public tra
 
 ## Research question
 
-**Where in Addis Ababa do high-density areas have relatively poor proximity to mapped public transit?**
+Where in Addis Ababa do high-density areas have relatively poor proximity to mapped public transit?
 
 The study deliberately measures Euclidean proximity to mapped transit access points, not full transport accessibility. It does not estimate walking time, service quality, destination accessibility, or whether a location is adequately served.
 
